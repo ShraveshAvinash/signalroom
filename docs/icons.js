@@ -1,0 +1,25 @@
+const paths={
+ code:'<path d="m6.5 7-5 5 5 5M17.5 7l5 5-5 5M14.5 3l-5 18"/>',
+ cases:'<rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/>',
+ chart:'<path d="M4 20V10m6 10V4m6 16v-6m5 6H2"/>',
+ book:'<path d="M12 6c-3-2-6-2.5-10-1.5v14c4-1 7-.5 10 1.5 3-2 6-2.5 10-1.5v-14C18 3.5 15 4 12 6v14"/>',
+ lock:'<rect x="4.5" y="10" width="15" height="11" rx="2.6"/><path d="M8 10V7a4 4 0 018 0v3m-4 5v1.5"/>',
+ clock:'<circle cx="12" cy="12" r="9.3"/><path d="M12 6.5v6l4 2"/>',
+ fingerprint:'<path d="M5.7 5.8a9 9 0 0 1 13 0M2.9 12a9 9 0 0 1 .8-3.2M21 13.2v-1a9 9 0 0 0-.9-3.9M5.7 18a16 16 0 0 0 1.2-6 5.2 5.2 0 0 1 10.4 0c0 4-.3 5.5-.9 8M3 15l-.3.8M12 11.2c.1 3.3-.2 6.8-1.6 10.2M8 20.4C9.3 17 9.4 15 9.4 12a2.6 2.6 0 0 1 5.2 0c0 4-.6 7.7-1.2 9.8M20.7 16l-.4 1.9"/>',
+ monitor:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4M6 8l2.5 2L6 12m5 0h4"/>',
+ mail:'<rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 7.8 5.7a2 2 0 0 0 2.4 0L21 6"/>',
+ globe:'<circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.4" ry="9.5"/><path d="M3 9h18M3 15h18"/>',
+ user:'<circle cx="9" cy="7.5" r="4"/><path d="M2 21v-2a6 5 0 0 1 6-5h2m8.5-3v2m0 7v2M14 14l1.5 1m6 3 1.5 1m-9 0 1.5-1m6-3 1.5-1"/><circle cx="18.5" cy="16.5" r="3.5"/>',
+ filter:'<path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/>',
+ down:'<path d="m6 9 6 6 6-6"/>',right:'<path d="m9 6 6 6-6 6"/>',back:'<path d="m15 6-6 6 6 6"/>',
+ help:'<circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.6 2.5C12.5 12.2 12 12.6 12 14m0 3v.1"/>',
+ info:'<circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.2"/>',
+ shield:'<path d="M12 2 4 5v6c0 6 4 9 8 11 4-2 8-5 8-11V5zM9 12l2 2 4-4"/>',
+ check:'<path d="m5 12 4 4L19 6"/>',close:'<path d="M6 6l12 12M6 18 18 6"/>',
+ search:'<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>',
+ note:'<path d="M20 13v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7zM13 21v-6a2 2 0 0 1 2-2h5M8 8h8m-8 4h3"/>',
+ logs:'<path d="M8 6h13M3 6h.1M8 12h13M3 12h.1M8 18h13M3 18h.1"/>',
+ retry:'<path d="M3 4v6h6M4 10a8 8 0 1 1 1 7"/>',
+ pin:'<path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/>'
+}
+export const icon=(name,size=18,cls='')=>`<svg width="${size}" height="${size}" class="ico ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name]}</svg>`

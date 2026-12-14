@@ -1,0 +1,11 @@
+{
+  "name": "signalroom",
+  "version": "1.0.0",
+  "description": "A browser-based SOC investigation lab with five fictional cases and scored analyst decisions.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "author": "Shravesh"
+}
